@@ -1,0 +1,6 @@
+{
+  "name": "Vaidik Jyotish",
+  "description": "Authentic Indian Vedic Astrology application featuring Kundli generation, planetary charts, dynamic daily, monthly & yearly predictions, auspicious remedies (Do's) and Vedic cautions (Don'ts).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
